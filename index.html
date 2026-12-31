@@ -34,7 +34,7 @@
     </div>
     <div class="hero-visual">
       <div class="rings" aria-hidden="true"></div>
-      <div class="device hero-device"><img src="assets/protezione.webp" width="841" height="1870" alt="Schermata Giano: protezione attiva, filtri per chiamate estere, fissi e cellulari"></div>
+      <div class="device hero-device"><div class="dashboard-shot"><img src="assets/protezione.webp" width="1220" height="2712" alt="Dashboard di Giano: protezione attiva, 18 chiamate bloccate e 4 verificate (dati dimostrativi)"><span class="demo-counter blocked" aria-hidden="true">18</span><span class="demo-counter verified" aria-hidden="true">4</span></div></div>
       <div class="floating-note"><span class="note-check">✓</span><div><strong>Protezione attiva</strong></div></div>
     </div>
   </div>
@@ -63,18 +63,30 @@
     <div class="features">
       <article><span class="line-icon">◎</span><h3>Filtri per tipo di numero</h3><p>Decidi separatamente come gestire i numeri esteri, i fissi italiani e i cellulari.</p></article>
       <article><span class="line-icon">✉</span><h3>Verifica tramite SMS</h3><p>In caso di blocco di un cellulare italiano sconosciuto, puoi chiedere a chi chiama una risposta via SMS.</p></article>
-      <article><span class="line-icon">◷</span><h3>Aspetto una chiamata</h3><p>Aspetti una consegna o la chiamata di un tecnico? Puoi consentire per un po’ le chiamate dai numeri italiani sconosciuti.</p></article>
-      <article><span class="line-icon">☷</span><h3>Registro chiamate</h3><p>Guarda quali chiamate Giano ha bloccato, consentito o verificato.</p></article>
-      <article><span class="line-icon">▤</span><h3>Regole ed eccezioni</h3><p>Scegli quali numeri o prefissi consentire e quali bloccare.</p></article>
+      <article><span class="line-icon">◷</span><h3>Stato della protezione</h3><p>Una notifica ti informa sullo stato del filtro. Nella dashboard puoi vedere se la protezione è attiva, parziale o sospesa.</p></article>
+      <article><span class="line-icon">☷</span><h3>Registro chiamate</h3><p>Guarda quali chiamate Giano ha gestito. Puoi aprire il registro anche toccando uno dei contatori nella dashboard.</p></article>
+      <article><span class="line-icon">▤</span><h3>Regole ed eccezioni</h3><p>Scegli quali numeri o prefissi consentire o bloccare. Se vuoi, lascia passare una richiamata urgente entro tre minuti.</p></article>
       <article><span class="line-icon">✓</span><h3>I dati del filtro restano sul telefono</h3><p>Giano applica le regole direttamente sul tuo dispositivo, senza inviare i numeri a una banca dati remota.</p></article>
     </div>
+    <article class="widget-callout">
+      <div>
+        <span class="gold-label feature-premium">Premium</span>
+        <h3>Aspetto una chiamata</h3>
+        <p>Se aspetti il corriere o la telefonata di un tecnico, puoi consentire per un po’ le chiamate dai numeri italiani sconosciuti. Puoi farlo anche dal widget sulla schermata home di Android, senza aprire l’app.</p>
+      </div>
+      <div class="widget-durations">
+        <h4>Per quanto tempo?</h4>
+        <ul><li>30 minuti</li><li>1 ora</li><li>2 ore</li><li>Solo la prossima chiamata che il filtro bloccherebbe, entro 2 ore</li></ul>
+        <p>Puoi terminare l’attesa quando vuoi. I numeri esteri e quelli bloccati esplicitamente continuano a seguire le tue regole.</p>
+      </div>
+    </article>
   </div>
 </section>
 <section class="section screens-section">
   <div class="shell">
-    <div class="section-intro"><h2>Come si presenta l’app</h2><p>Dalla schermata principale puoi controllare quali filtri sono attivi o sospendere la protezione. Nel registro trovi le chiamate gestite da Giano e, con Premium, le statistiche dettagliate.</p></div>
+    <div class="section-intro"><h2>Come si presenta l’app</h2><p>Dalla schermata principale puoi sospendere il filtro, controllare lo stato dei permessi SMS e aprire il registro. Con Premium trovi anche le statistiche degli ultimi 7 o 30 giorni.</p></div>
     <div class="screens" aria-label="Schermate dell’app" tabindex="0">
-      <figure><div class="device"><img src="assets/protezione.webp" width="841" height="1870" alt="Schermata Protezione di Giano" loading="lazy"></div><figcaption>Protezione</figcaption></figure>
+      <figure><div class="device"><div class="dashboard-shot"><img src="assets/protezione.webp" width="1220" height="2712" alt="Dashboard di Giano: protezione attiva, 18 chiamate bloccate e 4 verificate (dati dimostrativi)" loading="lazy"><span class="demo-counter blocked" aria-hidden="true">18</span><span class="demo-counter verified" aria-hidden="true">4</span></div></div><figcaption>Protezione <small> · dati dimostrativi</small></figcaption></figure>
       <figure><div class="device"><img src="assets/registro.webp" width="841" height="1870" alt="Registro delle chiamate con numeri offuscati" loading="lazy"></div><figcaption>Registro</figcaption></figure>
       <figure><div class="device"><img src="assets/statistiche.webp" width="841" height="1870" alt="Statistiche delle chiamate bloccate, autorizzate e verificate" loading="lazy"></div><figcaption>Statistiche</figcaption></figure>
     </div>
@@ -82,10 +94,10 @@
 </section>
 <section class="section premium-section" id="premium">
   <div class="shell">
-    <div class="section-intro"><h2>Giano Free e Premium</h2><p>Il filtro antispam è gratuito. Con Premium puoi, ad esempio, personalizzare il messaggio SMS e collegare le eccezioni ai tuoi impegni in calendario.</p></div>
+    <div class="section-intro"><h2>Giano Free e Premium</h2><p>Il filtro antispam è gratuito. Con Premium puoi scegliere come gestire gli SMS di verifica, impostare le eccezioni e usare il widget quando aspetti una telefonata.</p></div>
     <div class="plans">
-      <article class="plan"><h3>Giano Free</h3><div class="plan-price">Gratuito</div><p>Il filtro di base, senza costi di acquisto.</p><ul><li>Filtri delle chiamate</li><li>Verifica SMS con messaggio standard</li><li>Regole e registro delle chiamate</li></ul></article>
-      <article class="plan premium-plan"><h3>Giano <span class="gold-label">Premium</span></h3><div class="plan-price">3,99 €</div><p>Un solo pagamento, nessun abbonamento.</p><ul><li>Tutte le funzioni Free</li><li>Eccezioni automatiche tramite calendario</li><li>Messaggio SMS personalizzabile</li><li>Riconoscimento delle richiamate</li><li>Esportazione della configurazione</li></ul><span class="subtle">Puoi attivare Premium direttamente dall’app. Prezzo per l’Italia.</span></article>
+      <article class="plan"><h3>Giano Free</h3><div class="plan-price">Gratuito</div><p>Il filtro di base, senza costi di acquisto.</p><ul><li>Filtri per numeri esteri, fissi e cellulari italiani</li><li>Regole per numeri e prefissi</li><li>SMS standard: fino a 10 richieste al giorno, autorizzazione di 24 ore</li><li>Richiamata urgente entro tre minuti</li><li>Registro e contatori delle chiamate</li><li>Notifiche di blocco e stato della protezione</li></ul></article>
+      <article class="plan premium-plan"><h3>Giano <span class="gold-label">Premium</span></h3><div class="plan-price">3,99 €</div><p>Un solo pagamento, nessun abbonamento.</p><ul><li>Tutte le funzioni Free</li><li>Testo, limite giornaliero e durata delle autorizzazioni SMS personalizzabili</li><li>Eccezioni automatiche tramite calendario</li><li>Richiamate da numeri italiani che hai contattato, autorizzate per 24 ore</li><li>Aspetto una chiamata, anche dal widget Android</li><li>Suggerimenti per autorizzare numeri verificati più volte</li><li>Backup e ripristino delle regole e impostazioni</li><li>Statistiche delle chiamate degli ultimi 7 o 30 giorni</li></ul><span class="subtle">Puoi attivare Premium direttamente dall’app. Prezzo per l’Italia.</span></article>
     </div>
   </div>
 </section>
@@ -94,9 +106,12 @@
     <div><h2>Domande frequenti</h2><p>Dubbi sul filtro, sugli SMS o sui dati?</p></div>
     <div class="faq-list">
       <details><summary>Giano richiede un account?</summary><p>No. Puoi usare Giano senza registrarti. Se acquisti Premium, il pagamento passa da Google Play.</p></details>
-      <details><summary>Una chiamata importante può essere bloccata?</summary><p>Sì, può capitare. Giano applica le regole che hai impostato e non conosce l’identità di chi chiama. Se aspetti una telefonata importante, puoi consentire temporaneamente i numeri italiani sconosciuti.</p></details>
+      <details><summary>Una chiamata importante può essere bloccata?</summary><p>Sì, può capitare. Giano applica le regole che hai impostato e non conosce l’identità di chi chiama. Puoi usare la richiamata urgente oppure, con Premium, attivare «Aspetto una chiamata» quando sai che qualcuno deve contattarti.</p></details>
+      <details><summary>Posso attivare l’attesa senza aprire Giano?</summary><p>Sì, con Premium. Aggiungi il widget «Aspetto una chiamata» alla home di Android e scegli la durata dell’attesa. Se scegli la prossima chiamata, l’eccezione termina al primo numero nazionale che verrebbe bloccato, o dopo due ore. I numeri esteri e quelli bloccati esplicitamente seguono le regole già impostate.</p></details>
       <details><summary>La verifica SMS è obbligatoria?</summary><p>No. Puoi disattivare l’invio automatico degli SMS. Se lo lasci attivo, Giano ha bisogno dei permessi Android previsti. Il costo degli SMS dipende dalla tua tariffa.</p></details>
+      <details><summary>Posso personalizzare il numero di SMS inviati?</summary><p>Con Free puoi inviare fino a 10 richieste di verifica al giorno e le autorizzazioni durano 24 ore. Premium permette di cambiare il limite giornaliero, la durata e il testo del messaggio.</p></details>
       <details><summary>Cosa succede ai miei dati?</summary><p>Le regole, i numeri e gli esiti delle chiamate filtrate restano sul tuo telefono. Giano non li invia allo sviluppatore. Per sapere quali dati vengono trattati, consulta l’<a href="privacy.html" data-privacy>informativa sulla privacy</a>.</p></details>
+      <details><summary>Come faccio a sapere se la protezione è attiva?</summary><p>Controlla il riquadro nella dashboard o la notifica di stato. Android può revocare alcuni permessi o limitare le app inutilizzate; Giano ti avvisa quando rileva le restrizioni e ti permette di aprire le impostazioni del telefono.</p></details>
       <details><summary>Giano funziona su ogni telefono Android?</summary><p>Dipende dal dispositivo. Giano usa il sistema di filtro chiamate di Android e ha bisogno di alcuni permessi. Trovi i requisiti di compatibilità nella scheda su Google Play.</p></details>
     </div>
   </div>
